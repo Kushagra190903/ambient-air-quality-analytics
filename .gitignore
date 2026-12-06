@@ -1,0 +1,15 @@
+# secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*Zone.Identifier
